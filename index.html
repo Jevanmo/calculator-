@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="Calculator">
+      <section class="calc" role="application" aria-label="Calculator widget">
+        <header class="display">
+          <div class="expression" id="expression" aria-live="polite"></div>
+          <output class="result" id="result" aria-live="polite">0</output>
+        </header>
+
+        <div class="keys" id="keys">
+          <button class="key key--wide key--muted" data-action="clear" type="button">AC</button>
+          <button class="key key--muted" data-action="backspace" type="button">⌫</button>
+          <button class="key key--muted" data-value="%" type="button">%</button>
+          <button class="key key--op" data-value="/" type="button">÷</button>
+
+          <button class="key" data-value="7" type="button">7</button>
+          <button class="key" data-value="8" type="button">8</button>
+          <button class="key" data-value="9" type="button">9</button>
+          <button class="key key--op" data-value="*" type="button">×</button>
+
+          <button class="key" data-value="4" type="button">4</button>
+          <button class="key" data-value="5" type="button">5</button>
+          <button class="key" data-value="6" type="button">6</button>
+          <button class="key key--op" data-value="-" type="button">−</button>
+
+          <button class="key" data-value="1" type="button">1</button>
+          <button class="key" data-value="2" type="button">2</button>
+          <button class="key" data-value="3" type="button">3</button>
+          <button class="key key--op" data-value="+" type="button">+</button>
+
+          <button class="key key--muted" data-action="negate" type="button">±</button>
+          <button class="key" data-value="0" type="button">0</button>
+          <button class="key" data-value="." type="button">.</button>
+          <button class="key key--eq" data-action="equals" type="button">=</button>
+        </div>
+
+        <footer class="hint">
+          Keyboard: digits, <kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd> <kbd>%</kbd>,
+          <kbd>Enter</kbd>=, <kbd>Backspace</kbd>, <kbd>Esc</kbd>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
